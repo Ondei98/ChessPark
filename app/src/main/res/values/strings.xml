@@ -3,4 +3,5 @@
     <string name="PlayButton">Play Games</string>
     <string name="StatsButton">Stats</string>
     <string name="SettingsButton">Settings</string>
+    <string name="play_games_activity">Choose a game!</string>
 </resources>

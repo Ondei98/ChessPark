@@ -12,6 +12,9 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.ChessPark">
         <activity
+            android:name=".Game1Activity"
+            android:exported="false" />
+        <activity
             android:name=".PlayGamesActivity"
             android:exported="false" />
         <activity
